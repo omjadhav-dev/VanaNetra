@@ -1,7 +1,5 @@
 import json
 
-# Instead of using full district boundaries,
-# define small specific permitted cutting zones within AP
 zones = [
     {
         "name": "Papikondalu Permitted Block A",

@@ -1,3 +1,6 @@
+# VanaNetra AI Service — Phase 1 dependencies
+# New additions marked with [PHASE-1]
+
 flask>=3.0.0
 transformers>=4.40.0
 torch>=2.2.0
@@ -5,3 +8,7 @@ torchvision>=0.17.0
 Pillow>=10.0.0
 numpy>=1.26.0
 scikit-learn>=1.4.0
+
+# [PHASE-1] — needed for /predict-batch (JSON body parsing is built into Flask,
+# but requests is used in tests/manual calls)
+requests>=2.31.0
